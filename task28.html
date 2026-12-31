@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            padding: 0px;
+            margin: 0px;
+            box-sizing: border-box;
+        }
+        body{
+            height: 100vh;
+        }
+        .main{
+            height: 100%;
+            display: grid;
+            grid-template-areas: "first  first first"
+            "second third fourth"
+            "second fifth fourth"
+            "sixth sixth sixth";
+            padding: 15px;
+            gap: 15px;
+            grid-template-rows: .1fr .1fr 1fr .1fr;
+            grid-template-columns: .25fr 1fr .15fr;
+
+
+        }
+        .one{
+            grid-area: first;
+            border: 2px solid red;
+        }
+        .two{
+            grid-area: second;
+            border: 2px solid red;
+        }
+        .three{
+            grid-area: third;
+            border: 2px solid red;
+        }
+        .four{
+            grid-area: fourth;
+            border: 2px solid red;
+        }
+        .five{
+            grid-area: fifth;
+            border: 2px solid red;
+        }
+        .six{
+            grid-area: sixth;
+            border: 2px solid red;
+        }
+        @media(min-width:767px) and (max-width:1023px){
+            .main{
+            grid-template-areas: "first first"
+            "third third"
+            "second fifth"
+            "fourth sixth";
+            grid-template-columns: .25fr 1fr;
+            grid-template-rows: .1fr .1fr 1fr .1fr
+            }
+        }
+        @media(min-width:1024px){
+            .main{
+                
+            }
+        
+
+
+        }
+    </style>
+</head>
+<body>
+    <div class="main">
+        <div class="box one">Header</div>
+        <div class="box two">Side bar</div>
+        <div class="box three">Navigation</div>
+        <div class="box four">Ads</div>
+        <div class="box five">Main</div>
+        <div class="box six">Footer</div>
+    </div>
+    
+</body>
+</html>

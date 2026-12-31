@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0px;
+            padding: 0px;
+            box-sizing: border-box;
+        }
+        body{
+            height: 100vh;
+        }
+        .main{
+            height: 100%;
+            gap: 5px;
+            display: grid;
+            grid-template-areas: "first first first first first first"
+            "second third fourth fifth sixth seventh"
+            "eighth eighth eighth eighth eighth eighth ";
+        }
+        .box{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-weight: bold;
+        }
+        .one{
+            grid-area: first;
+            background-color: red;
+        }
+        .two{
+            grid-area: second;
+            background-color: olive;
+        }
+        .three{
+            grid-area: third;
+            background-color: yellow;
+        }
+        .four{
+            grid-area: fourth;
+            background-color: lightcoral;
+        }
+        .five{
+            grid-area: fifth;
+            background-color: green;
+        }
+        .six{
+            grid-area: sixth;
+            background-color: rosybrown;
+        }
+        .seven{
+            grid-area: seventh;
+            background-color: grey;
+        }
+        .eight{
+            grid-area: eighth;
+            background-color: blueviolet;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="main">
+        <div class="box one">BOX 1</div>
+        <div class="box two">BOX 2</div>
+        <div class="box three">BOX 3</div>
+        <div class="box four">BOX 4</div>
+        <div class="box five">BOX 5</div>
+        <div class="box six">BOX 6</div>
+        <div class="box seven">BOX 7</div>
+        <div class="box eight">BOX 8</div>
+    </div>
+    
+</body>
+</html>

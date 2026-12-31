@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0px;
+            padding: 0px;
+            box-sizing: border-box;
+        }
+        body{
+            height: 100vh;
+        }
+        .main{
+            height: 100%;
+            display: grid;
+            grid-template-areas: "first first second secondtask"
+            "third fourth fourth fourth"
+            "third fifth fifth sixth"
+            "third seventh seventh sixth";
+            grid-template-rows: .5fr .6fr .5fr 1fr;
+            grid-template-columns: 1.5fr .2fr .3fr .2fr;
+            padding: 10px;
+            gap: 10px;
+        }
+        .one{
+            grid-area: first;
+            background-color: orange;
+        }
+        .two{
+            grid-area: second;
+            background-color: grey;
+        }
+        .three{
+            grid-area: third;
+            background-color: orangered;
+        }
+        .four{
+            grid-area: fourth;
+            background-color: white;
+            display: grid;
+            grid-template-areas: "eighth nineth tenth eleventh";
+            padding: 20px;
+            gap: 20px;
+        }
+        .five{
+            grid-area: fifth;
+            background-color: skyblue;
+        }
+        .six{
+            grid-area: sixth;
+            background-color: yellowgreen;
+        }
+        .seven{
+            grid-area: seventh;
+            background-color: palevioletred;
+
+        }
+        .eight{
+            grid-area: eighth;
+            background-color: yellowgreen;
+            border-radius: 50%;
+        }
+        .nine{
+            grid-area: nineth;
+            background-color: palevioletred;
+            border-radius: 50%;
+        }
+        .ten{
+            grid-row: tenth;
+            border-radius: 50%;
+            background-color: rgb(109, 80, 109);
+        }
+        .eleven{
+            grid-area: eleventh;
+            background-color: orange;
+            border-radius: 50%;
+        }
+    </style>
+</head>
+<body>
+    <div class="main">
+    <div class="box one"></div>
+    <div class="box two"></div>
+    <div class="box three"></div>
+    <div class="box four">
+        <div class="box eight"></div>
+        <div class="box nine"></div>
+        <div class="box ten"></div>
+        <div class="box eleven"></div>
+    </div>
+    <div class="box five"></div>
+    <div class="box six"></div>
+    <div class="box seven"></div>
+    </div>
+    
+
+
+    
+</body>
+</html>

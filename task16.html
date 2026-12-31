@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0px;
+            padding: 0px;
+            box-sizing: border-box;
+        }
+        body{
+            border: 4px solid white;
+            height: 100vh;
+            background-color: blue;
+        }
+        .main{
+            height: 100%;
+            padding: 5px;
+            /* background-color: blue; */
+            display: grid;
+            gap: 5px;
+            grid-template-areas: "first second fourth"
+            "third third fifth"
+            "sixth seventh 0";
+        }
+        .box{
+            background-color: pink;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: xx-large;
+            font-weight: bold;
+            color: white;
+        }
+        .one{
+            grid-area: first;
+        }
+        .two{
+            grid-area: second;
+        }
+        .three{
+            grid-area: third;
+        }
+        .four{
+            grid-area: fourth;
+        }
+        .five{
+            grid-area: fifth;
+        }
+        .six{
+            grid-area: sixth;
+        }
+        .seven{
+            grid-area: seventh;
+        }
+    </style>
+</head>
+<body>
+    <div class="main">
+        <div class="box one">1</div>
+        <div class="box two">2</div>
+        <div class="box three">3</div>
+        <div class="box four">4</div>
+        <div class="box five">5</div>
+        <div class="box six">6</div>
+        <div class="box seven">7</div>
+    </div>
+    
+</body>
+</html>

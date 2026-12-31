@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0px;
+            padding: 0px;
+            box-sizing: border-box;
+        }
+        body{
+            height: 100vh;
+        }
+        .main{
+            height: 100%;
+            padding: 15px;
+            gap: 10px;
+            display: grid;
+            grid-template-areas: "first second second third"
+            "fourth second second third"
+            "fifth sixth seventh third"
+            "eighth sixth seventh third"
+            "nineth nineth seventh third"
+            "nineth nineth tenth tenth";
+            grid-template-columns: 100px 2fr 1fr 1fr;
+        }
+        .one{
+            grid-area: first;
+            background-color: orange;
+            border-radius: 50px;
+        }
+        .two{
+            grid-area: second;
+            background-color: lightgray;
+        }
+        .three{
+            grid-area: third;
+            background-color: lightsalmon;
+        }
+        .four{
+            grid-area: fourth;
+            background-color: yellowgreen;
+            border-radius: 50px;
+        }
+        .five{
+            grid-area: fifth;
+            background-color: plum;
+            border-radius: 50px;
+        }
+        .six{
+            grid-area: sixth;
+            background-color: rosybrown;
+        }
+        .seven{
+            grid-area: seventh;
+            background-color: lightblue;
+        }
+        .eight{
+            grid-area: eighth;
+            background-color: darkorange;
+            border-radius: 50px;
+        }
+        .nine{
+            grid-area: nineth;
+            background-color: orangered;
+        }
+        .ten{
+            grid-area: tenth;
+            background-color: greenyellow;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="main">
+        <div class="box one"></div>
+        <div class="box two"></div>
+        <div class="box three"></div>
+        <div class="box four"></div>
+        <div class="box five"></div>
+        <div class="box six"></div>
+        <div class="box seven"></div>
+        <div class="box eight"></div>
+        <div class="box nine"></div>
+        <div class="box ten"></div>
+    </div>
+    
+</body>
+</html>

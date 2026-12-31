@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            padding: 0px;
+            margin: 0px;
+            box-sizing: border-box;
+        }
+        body{
+            height: 100vh;
+
+        }
+        .main{
+            height: 100%;
+            display: grid;
+            grid-template-areas: "first first first"
+            "second third fourth"
+            "fifth fifth fifth";
+            gap: 15px;
+            padding: 15px;
+            grid-template-rows: .2fr 1fr .2fr;
+            grid-template-columns: .2fr 1fr .2fr;
+            
+        }
+        .one{
+            grid-area: first;
+            border: 2px solid aqua;
+        }
+        .two{
+            grid-area: second;
+            border: 2px solid aqua;
+        }
+        .three{
+            grid-area: third;
+            border: 2px solid aqua;
+        }
+        .four{
+            grid-area: fourth;
+            border: 2px solid aqua;
+        }
+        .five{
+            grid-area: fifth;
+            border: 2px solid aqua;
+        }
+        .box{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: xx-large;
+            font-weight: bold;
+        }
+        @media(max-width:767px){
+            .main{
+                grid-template-areas: "first"
+                "second"
+                "third"
+                "fourth"
+                "fifth";
+                grid-template-columns: 1fr;
+                grid-template-rows: .2fr .2fr 1fr .2fr .2fr;
+            }
+
+        }
+    </style>
+</head>
+<body>
+    <div class="main">
+        <div class="box one">A</div>
+        <div class="box two">B</div>
+        <div class="box three">C</div>
+        <div class="box four">D</div>
+        <div class="box five">E</div>
+    </div>
+
+
+</body>
+</html>

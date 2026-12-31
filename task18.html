@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0px;
+            padding: 0px;
+            box-sizing: border-box;
+        }
+        body{
+            height: 100vh;
+            background-color: lightsalmon;
+        }
+        .main{
+            height: 100%;
+            padding: 20px;
+            gap: 20px;
+            display: grid;
+            grid-template-areas: "first first second third"
+            "first first second seventh"
+            "fourth fifth sixth seventh"
+            "eighth nineth nineth nineth ";
+            grid-template-rows: 1fr 20px 150px 1fr;
+        }
+        .one{
+            grid-area: first;
+            background-color: green;
+
+        }
+        .two{
+            grid-area: second;
+            background-color:orange ;
+        }
+        .three{
+            grid-area: third;
+            background-color:lightgrey ;
+        }
+        .four{
+            grid-area: fourth;
+            background-color: purple;
+        }
+        .five{
+            grid-area: fifth;
+            background-color:yellow ;
+        }
+        .six{
+            grid-area: sixth;
+            background-color:plum ;
+        }
+        .seven{
+            grid-area: seventh;
+            background-color:brown ;
+        }
+        .eight{
+            grid-area: eighth;
+            background-color: lawngreen;
+        }
+        .nine{
+            grid-area: nineth;
+            background-color:orangered ;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="main">
+        <div class="box one"></div>
+        <div class="box two"></div>
+        <div class="box three"></div>
+        <div class="box four"></div>
+        <div class="box five"></div>
+        <div class="box six"></div>
+        <div class="box seven"></div>
+        <div class="box eight"></div>
+        <div class="box nine"></div>
+    </div>
+    
+</body>
+</html>
